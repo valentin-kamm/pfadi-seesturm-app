@@ -1,0 +1,15 @@
+.DS_Store
+# SwiftPM / Skip
+.build/
+.swiftpm/
+# Xcode
+xcuserdata/
+DerivedData/
+# Android / Gradle
+Android/.gradle/
+Android/.kotlin/
+Android/.idea/
+Android/build/
+Android/app/build/
+Android/lib/
+Android/local.properties
