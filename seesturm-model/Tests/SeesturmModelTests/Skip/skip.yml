@@ -1,7 +1,0 @@
-# Skip configuration for SeesturmModelTests module
-
-#build:
-#  contents:
-
-skip:
-  mode: 'native'

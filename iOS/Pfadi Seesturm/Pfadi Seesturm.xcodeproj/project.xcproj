@@ -11,6 +11,7 @@
     ],
   },
   "files": [
+    { "path": "Pfadi-Seesturm-Info.plist" },
     { "kind": "folder", "path": "Pfadi Seesturm", "target-membership": [ "Pfadi Seesturm" ] },
     { "kind": "group", "name": "Frameworks" },
     {
@@ -48,6 +49,7 @@
       ],
       "build-settings": {
         "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
+        "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME": "AccentColor",
         "CODE_SIGN_STYLE": "Automatic",
         "CURRENT_PROJECT_VERSION": "30",
         "DEVELOPMENT_TEAM": "59Q8LQSZVR",
@@ -55,6 +57,7 @@
         "ENABLE_PREVIEWS": "YES",
         "ENABLE_USER_SELECTED_FILES": "readonly",
         "GENERATE_INFOPLIST_FILE": "YES",
+        "INFOPLIST_FILE": "Pfadi-Seesturm-Info.plist",
         "INFOPLIST_KEY_CFBundleDisplayName": "Pfadi Seesturm",
         "INFOPLIST_KEY_LSApplicationCategoryType": "public.app-category.lifestyle",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]": "YES",
